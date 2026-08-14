@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuickOrder — Պատվիրիր հիմա</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">⚡ QuickOrder</div>
+  <button class="cart" onclick="openCart()">🛒 Զամբյուղ (<span id="count">0</span>)</button>
+</header>
+
+<section class="hero">
+  <h1>Պատվիրիր արագ ու հեշտ</h1>
+  <p>Ընտրիր ապրանքը, ավելացրու զամբյուղ և ուղարկիր պատվերը։</p>
+</section>
+
+<main>
+  <h2>Ապրանքներ</h2>
+  <div id="products" class="grid"></div>
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="box">
+    <button class="close" onclick="closeCart()">✕</button>
+    <h2>Քո պատվերը</h2>
+    <div id="items"></div>
+    <div class="total">Ընդհանուր՝ <b id="total">0 ֏</b></div>
+    <input id="name" placeholder="Անուն">
+    <input id="phone" placeholder="Հեռախոսահամար">
+    <input id="address" placeholder="Առաքման հասցե">
+    <button class="order" onclick="sendOrder()">Ուղարկել պատվերը</button>
+    <p id="message"></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
